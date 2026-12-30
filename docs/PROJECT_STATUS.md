@@ -4,7 +4,7 @@
 
 **Title:** RL-Based Adaptive Prefetcher for Edge Medical-Imaging AI Inference
 
-**Stage:** Pre-development / Milestone 0
+**Stage:** Milestone 1 (demand-only cache) implemented and tested in simulation; team approval pending
 
 **Primary objective:** Develop and evaluate a lightweight hardware prefetcher using online tabular SARSA reinforcement learning against a no-prefetch baseline and a stride-prefetching baseline.
 
@@ -55,7 +55,11 @@ These roles and the boundaries between modules must be confirmed by the team.
 
 ## Current Milestone
 
-Milestone 0: Environment and interface-contract preparation.
+Milestone 1: demand-only cache RTL. Implemented and verified in simulation on 2026-12-30; see
+[M1_CACHE.md](M1_CACHE.md). It follows a working baseline that the team has not approved yet
+([TEAM_DECISIONS.md](TEAM_DECISIONS.md)). It has not been synthesized.
+
+## Milestone 0: Environment and Interface-Contract Preparation
 
 Completed:
 - Python and Git available.
@@ -63,9 +67,9 @@ Completed:
 - GNU Make and G++ installed and version-checked.
 - Local Git repository initialized on branch `main`.
 - Initial directory structure created.
+- Initial documentation committed.
 
 Not yet completed:
-- Initial documentation committed.
 - Cache/memory interface contract approved.
 - Cache parameters and memory timing approved.
 - RL and reward/update interfaces approved.
@@ -74,8 +78,8 @@ Not yet completed:
 
 ## Next Actions
 
-1. Record initial project documentation.
-2. Review open decisions with the team and supervisors.
-3. Approve a versioned cache/interface contract.
-4. Create small RTL and Python milestones only after the required interfaces
-   and behavioral assumptions have been agreed.
+1. Review the M1 working baseline and open decisions with the team and supervisors.
+2. Approve a versioned cache/interface contract.
+3. Agree the `MEM_LAT` values and demand spacing with Person 1 and regenerate the baselines.
+4. Define multi-request tracking (one demand plus two prefetches) before starting the
+   prefetch milestone.

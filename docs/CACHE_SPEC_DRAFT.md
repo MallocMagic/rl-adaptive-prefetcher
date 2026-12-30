@@ -1,6 +1,10 @@
 # Cache Specification Draft
 
-**Status:** DRAFT — NOT APPROVED FOR RTL IMPLEMENTATION
+**Status:** DRAFT — NOT APPROVED AS A TEAM SPECIFICATION
+
+> M1 has been implemented against a working baseline that is still awaiting approval. See
+> [TEAM_DECISIONS.md](TEAM_DECISIONS.md#m1-working-baseline-2026-12-30) for the choices and
+> [M1_CACHE.md](M1_CACHE.md) for the behaviour as built. The text below is the original draft.
 
 ## 1. Purpose
 
